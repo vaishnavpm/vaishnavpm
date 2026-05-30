@@ -49,7 +49,8 @@ Backend-focused Full Stack Engineer with 3+ years of experience building SaaS ap
 
 ## 📫 Connect With Me
 
-* LinkedIn: linkedin.com/in/vaishnavpm
+* LinkedIn:<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="dark" data-type="VERTICAL" data-vanity="vaishnavpm" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/vaishnavpm?trk=profile-badge">Vaishnav P M</a></div>
+              
 * Email: [vaishnavpm107@gmail.com](mailto:vaishnavpm107@gmail.com)
 
 <p align="left">
