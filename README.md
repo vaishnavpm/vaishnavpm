@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 27 commits, 1 PRs, 0 issues, 0 stars, 10 repos, 0 followers"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: TypeScript 68%, CSS 17%, Java 7%, HTML 5%, JavaScript 3%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 29 commits, 1 PRs, 0 issues, 0 stars, 10 repos, 0 followers"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size: TypeScript 53%, JavaScript 24%, CSS 13%, Java 6%, HTML 4%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph: 30 contributions (Dec 14, 2025 – Dec 16, 2026); current streak 0 days; longest streak 3 days (May 29 – May 31, 2026)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph: 32 contributions (Dec 14, 2025 – Dec 16, 2026); current streak 1 days; longest streak 3 days (May 29 – May 31, 2026)"></picture>
 </p>
 
 <p align="center">
