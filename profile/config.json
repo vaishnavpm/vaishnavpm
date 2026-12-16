@@ -1,0 +1,185 @@
+{
+  "username": "vaishnavpm",
+  "name": "Vaishnav",
+  "fullName": "Vaishnav P M",
+  "role": "Full Stack Developer building modular HR software and production web applications",
+  "location": "Kochi, India",
+  "website": "https://vaishnavpm-portfolio.vercel.app/",
+  "avatar": "avatar.png",
+  "avatarCrop": {
+    "left": 0.215,
+    "top": 0.1,
+    "size": 0.56
+  },
+  "avatarBackgroundTolerance": 60,
+  "avatarSubject": [
+    {
+      "note": "face: the shade levels are taken from this area",
+      "cx": 0.525,
+      "cy": 0.49,
+      "rx": 0.26,
+      "ry": 0.24,
+      "face": true
+    }
+  ],
+  "about": [
+    {
+      "message": "Contributing to Hiring Management workflows in a modular HRMS portal",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "Working across Next.js and React frontend code and a NestJS, Prisma, and PostgreSQL backend",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "Previously shipped features for a multi-tenant marketing research SaaS platform",
+      "date": "2024-2026"
+    },
+    {
+      "message": "Started my professional software development career in 2023",
+      "date": "Aug 2023"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "NestJS",
+      "icon": "nestjs"
+    },
+    {
+      "name": "Prisma",
+      "icon": "prisma"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "React Native",
+      "icon": "react"
+    },
+    {
+      "name": "Redux",
+      "icon": "redux"
+    },
+    {
+      "name": "React Query",
+      "icon": "reactquery"
+    },
+    {
+      "name": "Azure DevOps",
+      "icon": "azuredevops",
+      "fallback": "pipeline"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    }
+  ],
+  "projectsFallbackLink": "https://vaishnavpm-portfolio.vercel.app/",
+  "projects": [
+    {
+      "name": "Modular HRMS — Hiring Management",
+      "link": "",
+      "description": "Hiring workflows for requisition approvals, job creation, recruiter assignment, candidate profiles and pipelines, and interview scheduling.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "NestJS",
+        "Prisma"
+      ]
+    },
+    {
+      "name": "Marketing Research SaaS Platform",
+      "link": "",
+      "description": "Multi-tenant research workflows, including meetings, calendars, discussion guides, polls, takeaways, reporting, and AI-enabled insights.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "React Query",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Enterprise Ticketing and Asset Management",
+      "link": "",
+      "description": "Enterprise ticketing and workflow features, including configurable forms, REST APIs, LDAP authentication, and Google OAuth.",
+      "language": "TypeScript",
+      "tags": [
+        "NestJS",
+        "PostgreSQL",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Commerce Platforms — NextME / Rockana",
+      "link": "",
+      "description": "E-commerce and customer management features, including admin dashboards, pricing, authentication, and mobile applications.",
+      "language": "TypeScript",
+      "tags": [
+        "React Native",
+        "NestJS",
+        "Firebase"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@vaishnavpm",
+      "url": "https://github.com/vaishnavpm",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/vaishnavpm",
+      "url": "https://linkedin.com/in/vaishnavpm",
+      "icon": "linkedin",
+      "fallback": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "vaishnavpm107",
+      "url": "mailto:vaishnavpm107@gmail.com",
+      "icon": "",
+      "fallback": "mail"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@_vaishnavpm",
+      "url": "https://www.instagram.com/_vaishnavpm/",
+      "icon": "instagram"
+    }
+  ]
+}

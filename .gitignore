@@ -1,0 +1,7 @@
+node_modules
+profile/data
+
+# Local source files, kept out of the public repo (the resume has a phone number).
+# profile/avatar.jpg is the copy the renderer uses.
+resume.pdf
+avatarcrop.jpg
